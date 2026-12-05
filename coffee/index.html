@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy Us a Coffee · Your Surviving Job</title>
+<meta name="description" content="Support Your Surviving Job via Ko-fi or crypto (EVM, Solana, GRAM / TON).">
+<meta name="theme-color" content="#0a0a09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your Surviving Job">
+<meta property="og:title" content="Buy Us a Coffee · Your Surviving Job">
+<meta property="og:description" content="Support Your Surviving Job via Ko-fi or crypto.">
+<meta property="og:image" content="https://hyyank.github.io/img/og.jpg">
+<meta property="og:url" content="https://hyyank.github.io/coffee/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>.no-js .copy-btn{display:none}.no-js .qr-btn{cursor:default}</style>
+<script>document.documentElement.classList.remove("no-js")</script>
+</head>
+<body class="coffee-page">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="wordmark" href="../">Your Surviving Job</a>
+  <nav class="bar-right">
+    <a class="opt" href="../#jobs">The jobs</a>
+    <a class="opt" href="../#reel">Watch</a>
+    <a class="is-active" href="./" aria-current="page">Coffee</a>
+    <a href="https://www.youtube.com/@YourSurvivingJob?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="coffee-hero" aria-labelledby="coffeeTitle">
+    <h1 id="coffeeTitle">Buy us a <em class="serif">coffee.</em></h1>
+  </section>
+
+  <div class="coffee-wrap">
+
+    <div class="pay-grid">
+
+      <!-- KO-FI -->
+      <section class="pay-card" aria-labelledby="kofiHeading">
+        <div class="pay-head">
+          <h2 id="kofiHeading">Ko-fi</h2>
+          <a class="kofi-ext" href="https://ko-fi.com/yoursurvivingjob" target="_blank" rel="noopener">
+            ko-fi.com
+            <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 11 11 3M5 3h6v6"/></svg>
+          </a>
+        </div>
+        <div class="kofi-embed-shell">
+          <iframe
+            id="kofiframe"
+            src="https://ko-fi.com/yoursurvivingjob/?hidefeed=true&amp;widget=true&amp;embed=true"
+            title="Support Your Surviving Job on Ko-fi"
+            height="728"
+            allow="payment *"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- CRYPTO (DROPDOWN + SINGLE CARD) -->
+      <section class="pay-card" aria-labelledby="cryptoHeading">
+        <div class="pay-head">
+          <h2 id="cryptoHeading">Crypto</h2>
+        </div>
+
+        <div class="crypto-picker" id="cryptoPicker">
+          <button type="button" class="crypto-select-btn" id="cryptoSelectBtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="cryptoHeading cryptoSelectedTitle">
+            <span class="crypto-opt-main" id="cryptoSelectedDisplay">
+              <span class="wallet-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M12 2.5 5.5 12.2 12 16l6.5-3.8L12 2.5Z"/><path d="M5.5 14.6 12 21.5l6.5-6.9L12 18.4l-6.5-3.8Z"/></svg>
+              </span>
+              <span class="crypto-opt-text">
+                <b id="cryptoSelectedTitle">EVM</b>
+                <small>ETH · BNB · USDT · USDC</small>
+              </span>
+            </span>
+            <svg class="crypto-caret" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+          </button>
+
+          <ul class="crypto-menu" id="cryptoMenu" role="listbox" aria-label="Select crypto wallet" hidden>
+            <li role="presentation">
+              <button type="button" class="crypto-option" role="option" data-wallet-select="evm" aria-selected="true">
+                <span class="crypto-opt-main">
+                  <span class="wallet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M12 2.5 5.5 12.2 12 16l6.5-3.8L12 2.5Z"/><path d="M5.5 14.6 12 21.5l6.5-6.9L12 18.4l-6.5-3.8Z"/></svg>
+                  </span>
+                  <span class="crypto-opt-text">
+                    <b>EVM</b>
+                    <small>ETH · BNB · USDT · USDC</small>
+                  </span>
+                </span>
+                <svg class="crypto-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+              </button>
+            </li>
+            <li role="presentation">
+              <button type="button" class="crypto-option" role="option" data-wallet-select="sol" aria-selected="false">
+                <span class="crypto-opt-main">
+                  <span class="wallet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M6.5 6h13l-2.5 3h-13L6.5 6Z"/><path d="M4 10.5h13l2.5 3h-13L4 10.5Z"/><path d="M6.5 15h13L17 18H4l2.5-3Z"/></svg>
+                  </span>
+                  <span class="crypto-opt-text">
+                    <b>Solana</b>
+                    <small>SOL · USDT · USDC</small>
+                  </span>
+                </span>
+                <svg class="crypto-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+              </button>
+            </li>
+            <li role="presentation">
+              <button type="button" class="crypto-option" role="option" data-wallet-select="ton" aria-selected="false">
+                <span class="crypto-opt-main">
+                  <span class="wallet-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><path d="M4.5 5.5h15a1.2 1.2 0 0 1 1.04 1.8L12 21 3.46 7.3A1.2 1.2 0 0 1 4.5 5.5Z"/><path d="M12 5.5V21"/></svg>
+                  </span>
+                  <span class="crypto-opt-text">
+                    <b>GRAM · TON</b>
+                    <small>GRAM · TON · USDT</small>
+                  </span>
+                </span>
+                <svg class="crypto-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- EVM PANE -->
+        <div class="crypto-pane" data-wallet-pane="evm" data-wallet-name="EVM" data-wallet-net="ERC-20 · BEP-20 · Arbitrum · Base · Polygon" data-wallet-addr="0x6b9ec5924753a44709ad6ec0560282e0f70b6a63">
+          <span class="net-badge">ERC-20 · BEP-20 · Arbitrum · Base · Polygon</span>
+          <button type="button" class="qr-btn" data-qr-open aria-label="Enlarge EVM QR code">
+            <svg viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="EVM address QR code"><path fill="currentColor" d="M4,4h7v1h-7zM14,4h1v1h-1zM18,4h1v1h-1zM23,4h1v1h-1zM26,4h7v1h-7zM4,5h1v1h-1zM10,5h1v1h-1zM13,5h4v1h-4zM19,5h3v1h-3zM26,5h1v1h-1zM32,5h1v1h-1zM4,6h1v1h-1zM6,6h3v1h-3zM10,6h1v1h-1zM12,6h3v1h-3zM20,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM28,6h3v1h-3zM32,6h1v1h-1zM4,7h1v1h-1zM6,7h3v1h-3zM10,7h1v1h-1zM12,7h2v1h-2zM17,7h5v1h-5zM26,7h1v1h-1zM28,7h3v1h-3zM32,7h1v1h-1zM4,8h1v1h-1zM6,8h3v1h-3zM10,8h1v1h-1zM12,8h1v1h-1zM22,8h3v1h-3zM26,8h1v1h-1zM28,8h3v1h-3zM32,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM12,9h4v1h-4zM17,9h1v1h-1zM19,9h1v1h-1zM24,9h1v1h-1zM26,9h1v1h-1zM32,9h1v1h-1zM4,10h7v1h-7zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h7v1h-7zM12,11h4v1h-4zM20,11h1v1h-1zM4,12h1v1h-1zM6,12h5v1h-5zM13,12h1v1h-1zM16,12h2v1h-2zM19,12h1v1h-1zM21,12h1v1h-1zM26,12h5v1h-5zM6,13h1v1h-1zM8,13h2v1h-2zM11,13h1v1h-1zM13,13h4v1h-4zM18,13h1v1h-1zM20,13h1v1h-1zM22,13h3v1h-3zM26,13h1v1h-1zM28,13h1v1h-1zM31,13h2v1h-2zM4,14h2v1h-2zM9,14h2v1h-2zM17,14h3v1h-3zM21,14h2v1h-2zM24,14h1v1h-1zM27,14h1v1h-1zM30,14h1v1h-1zM5,15h4v1h-4zM11,15h2v1h-2zM14,15h2v1h-2zM19,15h1v1h-1zM27,15h2v1h-2zM31,15h2v1h-2zM4,16h1v1h-1zM7,16h5v1h-5zM13,16h1v1h-1zM17,16h9v1h-9zM27,16h1v1h-1zM29,16h2v1h-2zM4,17h4v1h-4zM9,17h1v1h-1zM12,17h1v1h-1zM14,17h1v1h-1zM16,17h1v1h-1zM23,17h1v1h-1zM26,17h1v1h-1zM28,17h1v1h-1zM30,17h1v1h-1zM32,17h1v1h-1zM4,18h2v1h-2zM7,18h1v1h-1zM10,18h2v1h-2zM15,18h2v1h-2zM19,18h2v1h-2zM22,18h1v1h-1zM25,18h1v1h-1zM28,18h2v1h-2zM31,18h1v1h-1zM5,19h1v1h-1zM7,19h3v1h-3zM14,19h3v1h-3zM18,19h3v1h-3zM22,19h1v1h-1zM26,19h4v1h-4zM31,19h1v1h-1zM4,20h1v1h-1zM7,20h1v1h-1zM9,20h2v1h-2zM13,20h5v1h-5zM19,20h1v1h-1zM21,20h2v1h-2zM24,20h1v1h-1zM27,20h1v1h-1zM30,20h3v1h-3zM4,21h1v1h-1zM6,21h1v1h-1zM9,21h1v1h-1zM11,21h1v1h-1zM14,21h3v1h-3zM18,21h1v1h-1zM20,21h1v1h-1zM23,21h1v1h-1zM25,21h2v1h-2zM28,21h2v1h-2zM32,21h1v1h-1zM4,22h1v1h-1zM6,22h1v1h-1zM8,22h4v1h-4zM16,22h4v1h-4zM24,22h2v1h-2zM29,22h1v1h-1zM4,23h1v1h-1zM7,23h1v1h-1zM11,23h6v1h-6zM23,23h2v1h-2zM28,23h2v1h-2zM31,23h1v1h-1zM4,24h1v1h-1zM6,24h5v1h-5zM12,24h6v1h-6zM19,24h4v1h-4zM24,24h5v1h-5zM30,24h2v1h-2zM12,25h1v1h-1zM14,25h1v1h-1zM18,25h1v1h-1zM23,25h2v1h-2zM28,25h1v1h-1zM32,25h1v1h-1zM4,26h7v1h-7zM13,26h1v1h-1zM17,26h1v1h-1zM19,26h1v1h-1zM21,26h1v1h-1zM23,26h2v1h-2zM26,26h1v1h-1zM28,26h4v1h-4zM4,27h1v1h-1zM10,27h1v1h-1zM12,27h2v1h-2zM16,27h1v1h-1zM18,27h2v1h-2zM22,27h1v1h-1zM24,27h1v1h-1zM28,27h1v1h-1zM31,27h2v1h-2zM4,28h1v1h-1zM6,28h3v1h-3zM10,28h1v1h-1zM12,28h2v1h-2zM16,28h1v1h-1zM20,28h3v1h-3zM24,28h9v1h-9zM4,29h1v1h-1zM6,29h3v1h-3zM10,29h1v1h-1zM12,29h1v1h-1zM14,29h3v1h-3zM25,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM31,29h2v1h-2zM4,30h1v1h-1zM6,30h3v1h-3zM10,30h1v1h-1zM12,30h1v1h-1zM14,30h1v1h-1zM16,30h1v1h-1zM19,30h1v1h-1zM22,30h2v1h-2zM26,30h1v1h-1zM28,30h2v1h-2zM31,30h1v1h-1zM4,31h1v1h-1zM10,31h1v1h-1zM13,31h1v1h-1zM15,31h2v1h-2zM22,31h3v1h-3zM27,31h2v1h-2zM31,31h1v1h-1zM4,32h7v1h-7zM12,32h2v1h-2zM17,32h1v1h-1zM19,32h4v1h-4zM25,32h1v1h-1zM29,32h2v1h-2z"/></svg>
+          </button>
+          <div class="crypto-foot">
+            <p class="addr-box"><code><span class="hi">0x6b9e</span>c5924753a44709ad6ec0560282e0f7<span class="hi">0b6a63</span></code></p>
+            <button type="button" class="copy-btn" data-copy="0x6b9ec5924753a44709ad6ec0560282e0f70b6a63">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.5"/><path d="M3.5 10.5H2.8A.8.8 0 0 1 2 9.7V2.8c0-.44.36-.8.8-.8h6.9c.44 0 .8.36.8.8v.7"/></svg>
+              <span>Copy address</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- SOLANA PANE -->
+        <div class="crypto-pane" data-wallet-pane="sol" data-wallet-name="Solana" data-wallet-net="Solana Mainnet (SPL)" data-wallet-addr="3Ex5kyEz78h5FEZSSvrt5HufpuFBvGfoWYt41U6ngKxx" hidden>
+          <span class="net-badge">Solana Mainnet (SPL)</span>
+          <button type="button" class="qr-btn" data-qr-open aria-label="Enlarge Solana QR code">
+            <svg viewBox="0 0 41 41" shape-rendering="crispEdges" role="img" aria-label="Solana address QR code"><path fill="currentColor" d="M4,4h7v1h-7zM13,4h2v1h-2zM18,4h2v1h-2zM22,4h2v1h-2zM26,4h2v1h-2zM30,4h7v1h-7zM4,5h1v1h-1zM10,5h1v1h-1zM12,5h2v1h-2zM15,5h1v1h-1zM17,5h2v1h-2zM21,5h1v1h-1zM24,5h3v1h-3zM28,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM4,6h1v1h-1zM6,6h3v1h-3zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h2v1h-2zM17,6h1v1h-1zM20,6h3v1h-3zM24,6h1v1h-1zM27,6h1v1h-1zM30,6h1v1h-1zM32,6h3v1h-3zM36,6h1v1h-1zM4,7h1v1h-1zM6,7h3v1h-3zM10,7h1v1h-1zM12,7h5v1h-5zM28,7h1v1h-1zM30,7h1v1h-1zM32,7h3v1h-3zM36,7h1v1h-1zM4,8h1v1h-1zM6,8h3v1h-3zM10,8h1v1h-1zM15,8h1v1h-1zM19,8h1v1h-1zM21,8h2v1h-2zM25,8h1v1h-1zM28,8h1v1h-1zM30,8h1v1h-1zM32,8h3v1h-3zM36,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM17,9h2v1h-2zM20,9h1v1h-1zM22,9h1v1h-1zM24,9h1v1h-1zM26,9h1v1h-1zM28,9h1v1h-1zM30,9h1v1h-1zM36,9h1v1h-1zM4,10h7v1h-7zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM28,10h1v1h-1zM30,10h7v1h-7zM12,11h2v1h-2zM15,11h1v1h-1zM18,11h1v1h-1zM22,11h1v1h-1zM26,11h1v1h-1zM28,11h1v1h-1zM4,12h1v1h-1zM10,12h1v1h-1zM12,12h4v1h-4zM17,12h5v1h-5zM24,12h7v1h-7zM33,12h3v1h-3zM4,13h2v1h-2zM8,13h2v1h-2zM13,13h1v1h-1zM16,13h1v1h-1zM18,13h2v1h-2zM23,13h2v1h-2zM29,13h1v1h-1zM31,13h6v1h-6zM6,14h2v1h-2zM10,14h1v1h-1zM12,14h2v1h-2zM16,14h1v1h-1zM19,14h1v1h-1zM22,14h1v1h-1zM25,14h1v1h-1zM29,14h1v1h-1zM33,14h3v1h-3zM7,15h2v1h-2zM14,15h1v1h-1zM16,15h1v1h-1zM18,15h2v1h-2zM24,15h1v1h-1zM26,15h1v1h-1zM30,15h2v1h-2zM33,15h4v1h-4zM7,16h7v1h-7zM15,16h13v1h-13zM30,16h1v1h-1zM36,16h1v1h-1zM5,17h1v1h-1zM7,17h1v1h-1zM11,17h3v1h-3zM18,17h1v1h-1zM20,17h1v1h-1zM24,17h4v1h-4zM30,17h1v1h-1zM4,18h1v1h-1zM6,18h5v1h-5zM14,18h5v1h-5zM23,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM33,18h3v1h-3zM4,19h6v1h-6zM11,19h1v1h-1zM13,19h1v1h-1zM16,19h2v1h-2zM19,19h1v1h-1zM23,19h1v1h-1zM26,19h1v1h-1zM28,19h1v1h-1zM31,19h5v1h-5zM4,20h1v1h-1zM8,20h1v1h-1zM10,20h1v1h-1zM15,20h2v1h-2zM18,20h1v1h-1zM21,20h1v1h-1zM23,20h5v1h-5zM31,20h1v1h-1zM33,20h1v1h-1zM5,21h1v1h-1zM7,21h3v1h-3zM11,21h3v1h-3zM15,21h1v1h-1zM17,21h1v1h-1zM20,21h12v1h-12zM35,21h1v1h-1zM5,22h2v1h-2zM8,22h3v1h-3zM12,22h1v1h-1zM14,22h1v1h-1zM16,22h1v1h-1zM19,22h2v1h-2zM23,22h2v1h-2zM27,22h2v1h-2zM32,22h3v1h-3zM36,22h1v1h-1zM6,23h1v1h-1zM9,23h1v1h-1zM12,23h1v1h-1zM16,23h1v1h-1zM19,23h5v1h-5zM25,23h1v1h-1zM28,23h1v1h-1zM30,23h1v1h-1zM32,23h1v1h-1zM34,23h3v1h-3zM4,24h3v1h-3zM8,24h5v1h-5zM14,24h3v1h-3zM18,24h3v1h-3zM24,24h4v1h-4zM29,24h1v1h-1zM33,24h1v1h-1zM35,24h2v1h-2zM4,25h2v1h-2zM9,25h1v1h-1zM12,25h1v1h-1zM16,25h2v1h-2zM20,25h1v1h-1zM22,25h1v1h-1zM24,25h1v1h-1zM26,25h2v1h-2zM31,25h5v1h-5zM4,26h1v1h-1zM7,26h2v1h-2zM10,26h1v1h-1zM12,26h1v1h-1zM15,26h2v1h-2zM18,26h4v1h-4zM24,26h1v1h-1zM29,26h1v1h-1zM34,26h1v1h-1zM4,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM11,27h3v1h-3zM16,27h1v1h-1zM22,27h1v1h-1zM26,27h5v1h-5zM34,27h1v1h-1zM4,28h4v1h-4zM10,28h6v1h-6zM18,28h3v1h-3zM23,28h1v1h-1zM25,28h1v1h-1zM28,28h5v1h-5zM12,29h3v1h-3zM16,29h1v1h-1zM20,29h1v1h-1zM23,29h2v1h-2zM26,29h1v1h-1zM28,29h1v1h-1zM32,29h3v1h-3zM36,29h1v1h-1zM4,30h7v1h-7zM15,30h2v1h-2zM19,30h2v1h-2zM22,30h1v1h-1zM25,30h1v1h-1zM27,30h2v1h-2zM30,30h1v1h-1zM32,30h4v1h-4zM4,31h1v1h-1zM10,31h1v1h-1zM15,31h3v1h-3zM23,31h1v1h-1zM27,31h2v1h-2zM32,31h3v1h-3zM4,32h1v1h-1zM6,32h3v1h-3zM10,32h1v1h-1zM13,32h1v1h-1zM15,32h1v1h-1zM18,32h2v1h-2zM22,32h1v1h-1zM25,32h1v1h-1zM28,32h5v1h-5zM35,32h1v1h-1zM4,33h1v1h-1zM6,33h3v1h-3zM10,33h1v1h-1zM16,33h1v1h-1zM20,33h1v1h-1zM24,33h1v1h-1zM26,33h1v1h-1zM28,33h1v1h-1zM31,33h4v1h-4zM36,33h1v1h-1zM4,34h1v1h-1zM6,34h3v1h-3zM10,34h1v1h-1zM13,34h2v1h-2zM20,34h3v1h-3zM24,34h1v1h-1zM26,34h2v1h-2zM32,34h5v1h-5zM4,35h1v1h-1zM10,35h1v1h-1zM14,35h1v1h-1zM18,35h3v1h-3zM22,35h3v1h-3zM26,35h1v1h-1zM28,35h2v1h-2zM31,35h2v1h-2zM34,35h1v1h-1zM4,36h7v1h-7zM12,36h1v1h-1zM14,36h3v1h-3zM20,36h2v1h-2zM23,36h2v1h-2zM26,36h8v1h-8zM35,36h1v1h-1z"/></svg>
+          </button>
+          <div class="crypto-foot">
+            <p class="addr-box"><code><span class="hi">3Ex5ky</span>Ez78h5FEZSSvrt5HufpuFBvGfoWYt41U<span class="hi">6ngKxx</span></code></p>
+            <button type="button" class="copy-btn" data-copy="3Ex5kyEz78h5FEZSSvrt5HufpuFBvGfoWYt41U6ngKxx">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.5"/><path d="M3.5 10.5H2.8A.8.8 0 0 1 2 9.7V2.8c0-.44.36-.8.8-.8h6.9c.44 0 .8.36.8.8v.7"/></svg>
+              <span>Copy address</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- GRAM / TON PANE -->
+        <div class="crypto-pane" data-wallet-pane="ton" data-wallet-name="GRAM · TON" data-wallet-net="TON Network" data-wallet-addr="UQC1OJ0UfwLa5bboiw8Hq2gejOXT7Lwf5wB38jNiQal5Q4xJ" hidden>
+          <span class="net-badge">TON Network</span>
+          <button type="button" class="qr-btn" data-qr-open aria-label="Enlarge GRAM / TON QR code">
+            <svg viewBox="0 0 41 41" shape-rendering="crispEdges" role="img" aria-label="GRAM / TON address QR code"><path fill="currentColor" d="M4,4h7v1h-7zM12,4h5v1h-5zM18,4h1v1h-1zM20,4h2v1h-2zM24,4h1v1h-1zM27,4h1v1h-1zM30,4h7v1h-7zM4,5h1v1h-1zM10,5h1v1h-1zM14,5h3v1h-3zM20,5h2v1h-2zM23,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM4,6h1v1h-1zM6,6h3v1h-3zM10,6h1v1h-1zM14,6h2v1h-2zM17,6h1v1h-1zM25,6h1v1h-1zM27,6h2v1h-2zM30,6h1v1h-1zM32,6h3v1h-3zM36,6h1v1h-1zM4,7h1v1h-1zM6,7h3v1h-3zM10,7h1v1h-1zM12,7h2v1h-2zM15,7h2v1h-2zM18,7h2v1h-2zM21,7h2v1h-2zM24,7h1v1h-1zM26,7h3v1h-3zM30,7h1v1h-1zM32,7h3v1h-3zM36,7h1v1h-1zM4,8h1v1h-1zM6,8h3v1h-3zM10,8h1v1h-1zM12,8h2v1h-2zM18,8h1v1h-1zM22,8h3v1h-3zM26,8h1v1h-1zM30,8h1v1h-1zM32,8h3v1h-3zM36,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM12,9h3v1h-3zM16,9h2v1h-2zM20,9h4v1h-4zM25,9h1v1h-1zM30,9h1v1h-1zM36,9h1v1h-1zM4,10h7v1h-7zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM28,10h1v1h-1zM30,10h7v1h-7zM12,11h1v1h-1zM15,11h2v1h-2zM19,11h3v1h-3zM25,11h4v1h-4zM4,12h1v1h-1zM8,12h1v1h-1zM10,12h3v1h-3zM16,12h1v1h-1zM20,12h2v1h-2zM23,12h1v1h-1zM25,12h2v1h-2zM29,12h5v1h-5zM36,12h1v1h-1zM5,13h2v1h-2zM8,13h2v1h-2zM11,13h1v1h-1zM15,13h3v1h-3zM19,13h1v1h-1zM22,13h1v1h-1zM27,13h2v1h-2zM30,13h2v1h-2zM34,13h1v1h-1zM4,14h3v1h-3zM8,14h4v1h-4zM13,14h4v1h-4zM19,14h3v1h-3zM25,14h1v1h-1zM27,14h6v1h-6zM35,14h1v1h-1zM8,15h1v1h-1zM11,15h1v1h-1zM13,15h1v1h-1zM15,15h1v1h-1zM18,15h2v1h-2zM21,15h2v1h-2zM25,15h3v1h-3zM30,15h3v1h-3zM35,15h1v1h-1zM5,16h1v1h-1zM10,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM17,16h2v1h-2zM22,16h1v1h-1zM24,16h3v1h-3zM30,16h1v1h-1zM34,16h1v1h-1zM36,16h1v1h-1zM5,17h1v1h-1zM8,17h2v1h-2zM13,17h4v1h-4zM20,17h1v1h-1zM23,17h1v1h-1zM26,17h4v1h-4zM31,17h1v1h-1zM33,17h2v1h-2zM36,17h1v1h-1zM5,18h3v1h-3zM9,18h7v1h-7zM18,18h1v1h-1zM20,18h1v1h-1zM22,18h2v1h-2zM26,18h2v1h-2zM29,18h1v1h-1zM31,18h1v1h-1zM34,18h2v1h-2zM4,19h3v1h-3zM8,19h2v1h-2zM14,19h2v1h-2zM18,19h1v1h-1zM21,19h9v1h-9zM31,19h1v1h-1zM35,19h1v1h-1zM4,20h3v1h-3zM8,20h1v1h-1zM10,20h1v1h-1zM13,20h1v1h-1zM15,20h1v1h-1zM18,20h4v1h-4zM24,20h5v1h-5zM30,20h3v1h-3zM34,20h1v1h-1zM36,20h1v1h-1zM4,21h5v1h-5zM13,21h4v1h-4zM18,21h1v1h-1zM20,21h4v1h-4zM25,21h1v1h-1zM27,21h1v1h-1zM29,21h1v1h-1zM34,21h1v1h-1zM4,22h5v1h-5zM10,22h2v1h-2zM14,22h1v1h-1zM16,22h1v1h-1zM19,22h2v1h-2zM22,22h1v1h-1zM25,22h3v1h-3zM30,22h2v1h-2zM34,22h1v1h-1zM4,23h1v1h-1zM6,23h1v1h-1zM9,23h1v1h-1zM13,23h2v1h-2zM18,23h3v1h-3zM25,23h5v1h-5zM31,23h1v1h-1zM33,23h1v1h-1zM36,23h1v1h-1zM4,24h2v1h-2zM7,24h5v1h-5zM13,24h1v1h-1zM15,24h6v1h-6zM26,24h3v1h-3zM30,24h1v1h-1zM32,24h2v1h-2zM36,24h1v1h-1zM4,25h1v1h-1zM11,25h1v1h-1zM14,25h1v1h-1zM17,25h1v1h-1zM22,25h4v1h-4zM27,25h1v1h-1zM30,25h2v1h-2zM34,25h1v1h-1zM36,25h1v1h-1zM6,26h5v1h-5zM14,26h2v1h-2zM19,26h1v1h-1zM21,26h2v1h-2zM24,26h1v1h-1zM27,26h3v1h-3zM31,26h5v1h-5zM6,27h1v1h-1zM9,27h1v1h-1zM12,27h1v1h-1zM14,27h1v1h-1zM16,27h2v1h-2zM19,27h4v1h-4zM25,27h1v1h-1zM27,27h1v1h-1zM30,27h2v1h-2zM33,27h1v1h-1zM4,28h5v1h-5zM10,28h3v1h-3zM15,28h1v1h-1zM20,28h2v1h-2zM23,28h1v1h-1zM25,28h2v1h-2zM28,28h6v1h-6zM35,28h2v1h-2zM12,29h2v1h-2zM15,29h1v1h-1zM17,29h2v1h-2zM20,29h1v1h-1zM22,29h1v1h-1zM24,29h2v1h-2zM28,29h1v1h-1zM32,29h1v1h-1zM34,29h2v1h-2zM4,30h7v1h-7zM12,30h1v1h-1zM17,30h3v1h-3zM21,30h1v1h-1zM24,30h1v1h-1zM26,30h3v1h-3zM30,30h1v1h-1zM32,30h1v1h-1zM35,30h1v1h-1zM4,31h1v1h-1zM10,31h1v1h-1zM13,31h1v1h-1zM16,31h1v1h-1zM18,31h1v1h-1zM21,31h6v1h-6zM28,31h1v1h-1zM32,31h1v1h-1zM35,31h2v1h-2zM4,32h1v1h-1zM6,32h3v1h-3zM10,32h1v1h-1zM12,32h1v1h-1zM15,32h3v1h-3zM19,32h1v1h-1zM22,32h3v1h-3zM28,32h5v1h-5zM34,32h1v1h-1zM36,32h1v1h-1zM4,33h1v1h-1zM6,33h3v1h-3zM10,33h1v1h-1zM13,33h3v1h-3zM17,33h2v1h-2zM20,33h2v1h-2zM23,33h1v1h-1zM25,33h1v1h-1zM27,33h1v1h-1zM30,33h1v1h-1zM34,33h1v1h-1zM4,34h1v1h-1zM6,34h3v1h-3zM10,34h1v1h-1zM14,34h1v1h-1zM20,34h1v1h-1zM23,34h1v1h-1zM25,34h2v1h-2zM29,34h2v1h-2zM32,34h1v1h-1zM34,34h1v1h-1zM4,35h1v1h-1zM10,35h1v1h-1zM14,35h1v1h-1zM18,35h1v1h-1zM21,35h1v1h-1zM23,35h3v1h-3zM27,35h2v1h-2zM33,35h1v1h-1zM4,36h7v1h-7zM12,36h1v1h-1zM14,36h1v1h-1zM17,36h1v1h-1zM19,36h1v1h-1zM25,36h4v1h-4zM30,36h4v1h-4zM36,36h1v1h-1z"/></svg>
+          </button>
+          <div class="crypto-foot">
+            <p class="addr-box"><code><span class="hi">UQC1OJ</span>0UfwLa5bboiw8Hq2gejOXT7Lwf5wB38jNiQa<span class="hi">l5Q4xJ</span></code></p>
+            <button type="button" class="copy-btn" data-copy="UQC1OJ0UfwLa5bboiw8Hq2gejOXT7Lwf5wB38jNiQal5Q4xJ">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.5"/><path d="M3.5 10.5H2.8A.8.8 0 0 1 2 9.7V2.8c0-.44.36-.8.8-.8h6.9c.44 0 .8.36.8.8v.7"/></svg>
+              <span>Copy address</span>
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+
+    <section class="gratitude-card" id="gratitudeCard" aria-label="Thank-you note">
+      <svg class="thank-ecg" viewBox="0 0 180 34" aria-hidden="true">
+        <path id="cardEcgPath" d="M2 20 H66 L74 20 L81 6 L89 30 L97 3 L105 26 L111 20 H178"/>
+      </svg>
+      <blockquote class="gratitude-quote">
+        “Thank you sooooo much for your donation, but the greatest reward you have ever given me is your appreciation for my zombie story series <span class="kaomoji">^^~</span>”
+      </blockquote>
+    </section>
+
+  </div>
+</main>
+
+<dialog class="qr-modal" id="qrModal" aria-labelledby="qrModalTitle">
+  <div class="qr-modal-top">
+    <div>
+      <h3 id="qrModalTitle">Wallet</h3>
+      <span class="net-badge" id="qrModalNet"></span>
+    </div>
+    <button type="button" class="qr-close" id="qrModalClose" aria-label="Close QR dialog">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12"/></svg>
+    </button>
+  </div>
+  <div class="qr-modal-frame" id="qrModalFrame"></div>
+  <p class="addr-box"><code id="qrModalAddr"></code></p>
+  <button type="button" class="copy-btn" id="qrModalCopy" data-copy="">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.5"/><path d="M3.5 10.5H2.8A.8.8 0 0 1 2 9.7V2.8c0-.44.36-.8.8-.8h6.9c.44 0 .8.36.8.8v.7"/></svg>
+    <span>Copy address</span>
+  </button>
+</dialog>
+
+<div class="sr-only" aria-live="polite" id="copyStatus"></div>
+<canvas class="thank-sparks" id="thankSparks" aria-hidden="true"></canvas>
+
+<aside class="thank-toast" id="thankToast" role="status" aria-live="polite">
+  <div class="thank-toast-head">
+    <span class="thank-toast-badge">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.2S2.2 10.6 2.2 6.2A3.6 3.6 0 0 1 8 3.4a3.6 3.6 0 0 1 5.8 2.8c0 4.4-5.8 8-5.8 8Z"/></svg>
+      Thank you
+    </span>
+    <button type="button" class="thank-toast-close" id="thankToastClose" aria-label="Dismiss thank-you note">
+      <svg width="11" height="11" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12"/></svg>
+    </button>
+  </div>
+  <svg class="thank-toast-ecg" viewBox="0 0 260 24" aria-hidden="true">
+    <path id="toastEcgPath" d="M2 15 H88 L96 15 L103 4 L111 21 L119 2 L127 19 L133 15 H258"/>
+  </svg>
+  <p>“Thank you sooooo much for your donation, but the greatest reward you have ever given me is your appreciation for my zombie story series <span class="kaomoji">^^~</span>”</p>
+  <i class="thank-toast-bar" id="thankToastBar" aria-hidden="true"></i>
+</aside>
+
+<footer>
+  <div class="foot-row">
+    <span>Zombie outbreak · AI takeover · Alien invasion · Ultimate chaos</span>
+    <nav>
+      <a href="../">Home</a>
+      <a href="https://www.youtube.com/@YourSurvivingJob" target="_blank" rel="noopener">YouTube</a>
+      <a href="./" aria-current="page">Buy me a coffee</a>
+      <a href="mailto:dungocminhhoang@gmail.com">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+    </nav>
+  </div>
+  <div class="giant" aria-hidden="true"><span>Your Surviving Job</span></div>
+  <div class="fine"><span>© 2026 Your Surviving Job</span><span>Fiction, made for entertainment. Survival tips are general knowledge, not professional advice.</span></div>
+</footer>
+
+<script>
+(() => {
+  const statusEl = document.getElementById("copyStatus");
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const copyIcon = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.5"/><path d="M3.5 10.5H2.8A.8.8 0 0 1 2 9.7V2.8c0-.44.36-.8.8-.8h6.9c.44 0 .8.36.8.8v.7"/></svg><span>Copy address</span>';
+  const checkIcon = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg><span>Copied</span>';
+
+  /* ---------- crypto dropdown ---------- */
+  const picker = document.getElementById("cryptoPicker");
+  const selectBtn = document.getElementById("cryptoSelectBtn");
+  const selectedDisplay = document.getElementById("cryptoSelectedDisplay");
+  const menu = document.getElementById("cryptoMenu");
+  const options = [...document.querySelectorAll("[data-wallet-select]")];
+  const panes = [...document.querySelectorAll("[data-wallet-pane]")];
+
+  function closeMenu() {
+    if (!menu || !selectBtn) return;
+    menu.hidden = true;
+    selectBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function selectWallet(id) {
+    options.forEach((opt) => {
+      const match = opt.dataset.walletSelect === id;
+      opt.setAttribute("aria-selected", String(match));
+      if (match && selectedDisplay) {
+        const main = opt.querySelector(".crypto-opt-main");
+        if (main) {
+          const clone = main.cloneNode(true);
+          const b = clone.querySelector("b");
+          if (b) b.id = "cryptoSelectedTitle";
+          selectedDisplay.replaceChildren(...clone.childNodes);
+        }
+      }
+    });
+    panes.forEach((pane) => {
+      pane.hidden = pane.dataset.walletPane !== id;
+    });
+    closeMenu();
+  }
+
+  selectBtn?.addEventListener("click", () => {
+    const willOpen = menu.hidden;
+    menu.hidden = !willOpen;
+    selectBtn.setAttribute("aria-expanded", String(willOpen));
+  });
+
+  options.forEach((opt) => {
+    opt.addEventListener("click", () => selectWallet(opt.dataset.walletSelect));
+  });
+
+  document.addEventListener("click", (e) => {
+    if (picker && !picker.contains(e.target)) closeMenu();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu && !menu.hidden) {
+      closeMenu();
+      selectBtn?.focus();
+    }
+  });
+
+  /* ---------- gentle ambient particles + donor toast ---------- */
+  const canvas = document.getElementById("thankSparks");
+  const ctx = canvas ? canvas.getContext("2d") : null;
+  const toast = document.getElementById("thankToast");
+  const toastClose = document.getElementById("thankToastClose");
+  const toastEcg = document.getElementById("toastEcgPath");
+  const cardEcg = document.getElementById("cardEcgPath");
+  const gratitudeCard = document.getElementById("gratitudeCard");
+  const palette = ["#ff5b24", "#ff8247", "#ffb878", "#ebe4d6"];
+  const ambientCount = window.innerWidth < 700 ? 8 : 14;
+  const particles = [];
+  let toastTimer = 0;
+  let toastHovered = false;
+  let lastNow = performance.now();
+
+  function sizeCanvas() {
+    if (!canvas) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+    canvas._dpr = dpr;
+  }
+  sizeCanvas();
+  window.addEventListener("resize", sizeCanvas);
+
+  function spawnAmbient(p = {}, randomLife = false) {
+    const dpr = canvas?._dpr || 1;
+    const isHeart = Math.random() < 0.28;
+    const max = 6.5 + Math.random() * 5.5;
+    return Object.assign(p, {
+      ambient: true,
+      x: Math.random() * (canvas ? canvas.width : window.innerWidth),
+      y: (canvas ? canvas.height : window.innerHeight) * (0.52 + Math.random() * 0.52),
+      vx: (Math.random() - 0.5) * 6 * dpr,
+      vy: -(14 + Math.random() * 22) * dpr,
+      swayFreq: 0.7 + Math.random() * 1.1,
+      swayAmp: (4 + Math.random() * 8) * dpr,
+      phase: Math.random() * Math.PI * 2,
+      size: (isHeart ? 3.4 + Math.random() * 2.1 : 1.0 + Math.random() * 1.6) * dpr,
+      heart: isHeart,
+      color: isHeart ? "#ff5b24" : palette[(Math.random() * palette.length) | 0],
+      alpha: isHeart ? 0.28 + Math.random() * 0.22 : 0.24 + Math.random() * 0.28,
+      life: randomLife ? Math.random() * max : 0,
+      max,
+    });
+  }
+
+  function drawHeart(c, x, y, r) {
+    c.beginPath();
+    c.moveTo(x, y + r * 0.65);
+    c.bezierCurveTo(x - r * 1.25, y - r * 0.25, x - r * 0.7, y - r * 1.15, x, y - r * 0.45);
+    c.bezierCurveTo(x + r * 0.7, y - r * 1.15, x + r * 1.25, y - r * 0.25, x, y + r * 0.65);
+    c.closePath();
+    c.fill();
+  }
+
+  function stepParticles(now) {
+    const dt = Math.min(0.05, (now - lastNow) / 1000);
+    lastNow = now;
+    if (!document.hidden && ctx && canvas) {
+      const dpr = canvas._dpr || 1;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.life += dt;
+        if (p.life >= p.max) {
+          if (p.ambient) spawnAmbient(p, false);
+          else particles.splice(i, 1);
+          continue;
+        }
+        const t = p.life / p.max;
+        p.x += (p.vx + Math.sin(p.life * p.swayFreq + p.phase) * p.swayAmp) * dt;
+        p.y += p.vy * dt;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.sin(t * Math.PI) * p.alpha);
+        ctx.fillStyle = p.color;
+        if (p.heart) {
+          ctx.shadowColor = "#ff5b24";
+          ctx.shadowBlur = 8 * dpr;
+          drawHeart(ctx, p.x, p.y, p.size * (1 - t * 0.15));
+        } else {
+          ctx.globalCompositeOperation = "lighter";
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size * (1 - t * 0.25), 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+    }
+    requestAnimationFrame(stepParticles);
+  }
+
+  if (!reduceMotion && canvas && ctx) {
+    for (let i = 0; i < ambientCount; i++) particles.push(spawnAmbient({}, true));
+    requestAnimationFrame(stepParticles);
+  }
+
+  function pulseEcg(pathEl) {
+    if (!pathEl || reduceMotion || typeof pathEl.getTotalLength !== "function") return;
+    const len = pathEl.getTotalLength();
+    pathEl.style.transition = "none";
+    pathEl.style.strokeDasharray = String(len);
+    pathEl.style.strokeDashoffset = String(len);
+    pathEl.getBoundingClientRect();
+    pathEl.style.transition = "stroke-dashoffset 1.15s cubic-bezier(.16, 1, .3, 1)";
+    pathEl.style.strokeDashoffset = "0";
+  }
+
+  function scheduleToastHide(ms) {
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      if (!toastHovered && toast) toast.classList.remove("is-open");
+    }, ms);
+  }
+
+  function celebrateDonor(originEl) {
+    gratitudeCard?.classList.add("is-lit");
+    pulseEcg(cardEcg);
+
+    if (toast) {
+      toast.classList.remove("is-open");
+      void toast.offsetWidth;
+      toast.classList.add("is-open");
+      pulseEcg(toastEcg);
+      scheduleToastHide(9000);
+    }
+
+    if (reduceMotion || !canvas || !ctx) return;
+    const dpr = canvas._dpr || 1;
+    const rect = originEl?.getBoundingClientRect?.();
+    const ox = (rect ? rect.left + rect.width / 2 : window.innerWidth * 0.5) * dpr;
+    const oy = (rect ? rect.top + rect.height / 2 : window.innerHeight * 0.72) * dpr;
+
+    for (let i = 0; i < 18; i++) {
+      const isHeart = i % 3 === 0;
+      const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.8;
+      const speed = (36 + Math.random() * 64) * dpr;
+      particles.push({
+        ambient: false,
+        x: ox + (Math.random() - 0.5) * 28 * dpr,
+        y: oy + (Math.random() - 0.5) * 12 * dpr,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed - 18 * dpr,
+        swayFreq: 1.6 + Math.random() * 2,
+        swayAmp: (8 + Math.random() * 14) * dpr,
+        phase: Math.random() * Math.PI * 2,
+        size: (isHeart ? 4.2 + Math.random() * 2.4 : 1.4 + Math.random() * 1.8) * dpr,
+        heart: isHeart,
+        color: isHeart ? "#ff5b24" : palette[i % palette.length],
+        alpha: 0.55 + Math.random() * 0.25,
+        life: 0,
+        max: 1.8 + Math.random() * 1.4,
+      });
+    }
+  }
+
+  toastClose?.addEventListener("click", () => {
+    clearTimeout(toastTimer);
+    toast?.classList.remove("is-open");
+  });
+  toast?.addEventListener("pointerenter", () => { toastHovered = true; clearTimeout(toastTimer); });
+  toast?.addEventListener("pointerleave", () => { toastHovered = false; scheduleToastHide(4200); });
+
+  document.querySelectorAll('.kofi-ext').forEach((link) => {
+    link.addEventListener("click", () => celebrateDonor(link));
+  });
+
+  let kofiCelebrated = false;
+  window.addEventListener("blur", () => {
+    const active = document.activeElement;
+    if (!kofiCelebrated && active && active.id === "kofiframe") {
+      kofiCelebrated = true;
+      celebrateDonor(active);
+      setTimeout(() => { kofiCelebrated = false; }, 15000);
+    }
+  });
+
+  /* ---------- copy + QR zoom ---------- */
+  async function writeClipboard(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+  }
+
+  document.addEventListener("click", async (e) => {
+    const btn = e.target.closest("[data-copy]");
+    if (!btn) return;
+    const addr = btn.getAttribute("data-copy");
+    if (!addr) return;
+    try {
+      await writeClipboard(addr);
+      btn.classList.add("is-copied");
+      btn.innerHTML = checkIcon;
+      if (statusEl) statusEl.textContent = "Wallet address copied to clipboard. Thank you sooooo much for your donation!";
+      const parentDialog = btn.closest("dialog");
+      if (parentDialog && parentDialog.open) {
+        setTimeout(() => {
+          parentDialog.close();
+          celebrateDonor(null);
+        }, 360);
+      } else {
+        celebrateDonor(btn);
+      }
+      clearTimeout(btn._copyTimer);
+      btn._copyTimer = setTimeout(() => {
+        btn.classList.remove("is-copied");
+        btn.innerHTML = copyIcon;
+      }, 2200);
+    } catch (_) {}
+  });
+
+  const modal = document.getElementById("qrModal");
+  if (modal && typeof modal.showModal === "function") {
+    const titleEl = document.getElementById("qrModalTitle");
+    const netEl = document.getElementById("qrModalNet");
+    const frameEl = document.getElementById("qrModalFrame");
+    const addrEl = document.getElementById("qrModalAddr");
+    const modalCopy = document.getElementById("qrModalCopy");
+
+    document.querySelectorAll("[data-qr-open]").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const pane = trigger.closest("[data-wallet-pane]");
+        const svg = trigger.querySelector("svg");
+        if (!pane || !svg) return;
+        const addr = pane.dataset.walletAddr || "";
+        titleEl.textContent = pane.dataset.walletName || "Wallet";
+        netEl.textContent = pane.dataset.walletNet || "";
+        frameEl.replaceChildren(svg.cloneNode(true));
+        addrEl.textContent = addr;
+        modalCopy.setAttribute("data-copy", addr);
+        modalCopy.classList.remove("is-copied");
+        modalCopy.innerHTML = copyIcon;
+        modal.showModal();
+      });
+    });
+
+    document.getElementById("qrModalClose")?.addEventListener("click", () => modal.close());
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.close();
+    });
+  }
+})();
+</script>
+</body>
+</html>
